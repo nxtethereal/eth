@@ -1,1 +1,1 @@
-Latest eth! release: 2.2.2
+Latest eth! release: 2.3.0
